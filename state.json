@@ -1,8 +1,6 @@
 {
   "consecutive_errors": 0,
   "error_alert_sent": false,
-  "last_success": "2026-12-09T20:39:56+00:00",
-  "open_keys": [
-    "24938+25953"
-  ]
+  "last_success": "2026-12-10T11:25:24+00:00",
+  "open_keys": []
 }
